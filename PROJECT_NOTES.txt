@@ -1,0 +1,15 @@
+Project: CAFE 3D website prototype
+Primary location: Khanda Colony, New Panvel West
+Established: 2019 (provided by the user)
+Audience: Mainly students and young people aged approximately 13 to 22, along with families and birthday groups (provided by the user)
+Contact: 080090 03799 (provided by the user)
+Instagram: @cafe3d_khanda_colony (provided by the user)
+
+Design direction: Warm, casual, accessible and tidy. The palette takes cues from the supplied CAFE 3D logo and storefront, using cream, deep maroon, coffee brown and muted gold.
+
+
+Branch finder:
+The Locations section lists CAFE 3D listings in Khanda Colony, New Panvel East, Old Panvel and Karanjade. Other outlet addresses and phone numbers were taken from public listings and should be confirmed by the business before final publication. The Find nearest button asks the visitor for browser location permission and opens a Google Maps search centred on their location. The website does not store location data.
+
+Birthday image:
+The birthday section uses the supplied balloon-decorated storefront photograph (cafe-birthday-balloon.jpeg). The earlier low-resolution birthday image was removed.

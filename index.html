@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Good food, good company and a comfortable place to spend time. Explore the menu and find CAFE 3D in Khanda Colony, New Panvel.">
+  <meta name="theme-color" content="#6d2631">
+  <title>CAFE 3D | Good food. Good company.</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="CAFE 3D home">
+        <img src="assets/cafe-3d-logo.webp" alt="CAFE 3D logo">
+        <span><strong>CAFE 3D</strong><small>KHANDA COLONY</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">Our place</a>
+        <a href="#menu">Menu</a>
+        <a href="#birthdays">Birthdays</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#locations">Locations</a>
+        <a class="nav-visit" href="#locations">Find nearest</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> A neighbourhood café since 2019</p>
+        <h1>Good food.<br><em>Good company.</em><br>Your kind of place.</h1>
+        <p class="hero-text">For after-class plans, family meals, birthday celebrations and those evenings that turn into great memories.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#menu">Explore the menu <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#visit">Come find us <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-star">✳</span><span>Casual bites, easy prices and a comfortable place to stay awhile.</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo-frame">
+          <img src="assets/cafe-home-signage.webp" alt="CAFE 3D signage and food display">
+        </div>
+        <div class="hero-stamp"><span>GOOD TIMES</span><strong>2019</strong><span>AND COUNTING</span></div>
+        <div class="hero-caption">Your neighbourhood<br>meet-up spot.</div>
+      </div>
+    </section>
+
+    <section class="quick-strip" aria-label="What makes CAFE 3D special">
+      <div><span>01</span><strong>Easy on the pocket</strong></div>
+      <div><span>02</span><strong>Made for meet-ups</strong></div>
+      <div><span>03</span><strong>Room for celebrations</strong></div>
+    </section>
+
+    <section class="section-shell about-section" id="about">
+      <div class="section-heading">
+        <p class="eyebrow">A little about us</p>
+        <h2>Not every plan needs<br><em>a special occasion.</em></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-photo">
+          <img src="assets/cafe-interior.jpeg" alt="Seating area inside CAFE 3D">
+          <span class="photo-label">A seat is waiting for you</span>
+        </div>
+        <div class="about-copy">
+          <p class="lead">Sometimes it is just a quick bite after class. Sometimes it is dinner with family. And sometimes the whole gang is here for a birthday.</p>
+          <p>CAFE 3D has been part of Khanda Colony since 2019. It brings together affordable food, a relaxed atmosphere and a comfortable place to catch up. Come in for a snack, stay for the conversation.</p>
+          <div class="about-facts">
+            <div><strong>2019</strong><span>Established</span></div>
+            <div><strong>3D</strong><span>Your local hangout</span></div>
+            <div><strong>All are welcome</strong><span>Friends and families</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="plans-section">
+      <div class="section-shell">
+        <div class="section-heading centered-heading">
+          <p class="eyebrow">Whatever brings you in</p>
+          <h2>There's room for <em>your kind of plan.</em></h2>
+          <p class="section-intro">A quick break, a family meal or a celebration with your favourite people.</p>
+        </div>
+        <div class="plan-grid">
+          <article class="plan-card plan-student">
+            <span class="plan-number">01 / BETWEEN CLASSES</span>
+            <div><h3>One more<br>round with friends.</h3><p>Grab a bite, catch up and take a break from the day.</p></div>
+          </article>
+          <article class="plan-card plan-family">
+            <span class="plan-number">02 / FAMILY TIME</span>
+            <div><h3>Good food<br>around the table.</h3><p>A relaxed spot to sit together and enjoy a meal.</p></div>
+          </article>
+          <article class="plan-card plan-birthday">
+            <span class="plan-number">03 / MAKE A WISH</span>
+            <div><h3>Make the day<br>a little bigger.</h3><p>Planning a birthday? Ask us about the celebration space.</p><a href="#birthdays">Plan a birthday <span>→</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-shell" id="menu">
+      <div class="menu-intro">
+        <div>
+          <p class="eyebrow">Something for every craving</p>
+          <h2>The <em>menu.</em></h2>
+          <p>Browse the food and drinks at CAFE 3D. Search for a favourite or choose a category to narrow things down.</p>
+        </div>
+        <div class="menu-side-note"><span class="menu-dot"></span><span>Menu prices are shown as provided in the supplied menu. Please confirm availability and current prices with the café.</span></div>
+      </div>
+      <div class="menu-tools">
+        <label class="search-box" for="menuSearch">
+          <span aria-hidden="true">⌕</span>
+          <input id="menuSearch" type="search" placeholder="Search dishes or drinks..." autocomplete="off">
+          <kbd>SEARCH</kbd>
+        </label>
+        <div class="menu-count" id="menuCount" aria-live="polite"></div>
+      </div>
+      <div class="category-list" id="categoryList" aria-label="Filter menu by category"></div>
+      <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+      <div class="menu-empty" id="menuEmpty" hidden>
+        <strong>No items found.</strong>
+        <span>Try a different name or category.</span>
+      </div>
+      <div class="menu-more-wrap"><button class="button button-outline" id="loadMore" type="button">Show more items <span>↓</span></button></div>
+      <p class="menu-footnote">A few spellings and prices in the original printed menu are unclear. They are noted in the project instructions for checking before the website goes live.</p>
+    </section>
+
+    <section class="food-feature">
+      <div class="food-feature-image"><img src="assets/loaded-snack.webp" alt="A loaded snack platter served at CAFE 3D"></div>
+      <div class="food-feature-copy">
+        <p class="eyebrow">Made for sharing</p>
+        <h2>Order a little extra.<br><em>Stay a little longer.</em></h2>
+        <p>From quick snacks to plates for the table, find something that fits the moment.</p>
+        <a class="text-link" href="#menu">Find something to eat <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="birthday-section section-shell" id="birthdays">
+      <div class="birthday-copy">
+        <p class="eyebrow">The candles deserve a proper setting</p>
+        <h2>Birthday plans?<br><em>Bring your people.</em></h2>
+        <p>CAFE 3D has a space for birthday celebrations and group get-togethers. Tell us a little about your plan and get in touch to discuss the details.</p>
+        <a class="button button-light" href="https://wa.me/918009003799?text=Hi%20CAFE%203D%2C%20I%20would%20like%20to%20enquire%20about%20a%20birthday%20celebration." target="_blank" rel="noopener">Enquire on WhatsApp <span>↗</span></a>
+      </div>
+      <div class="birthday-photo"><img src="assets/cafe-birthday-balloon.jpeg" alt="CAFE 3D storefront decorated with red and white balloons for a celebration"></div>
+      <div class="birthday-sparkle" aria-hidden="true">✳</div>
+    </section>
+
+    <section class="gallery-section section-shell" id="gallery">
+      <div class="section-heading gallery-heading">
+        <div><p class="eyebrow">A glimpse of 3D</p><h2>Good times, <em>served here.</em></h2></div>
+        <p>Have a look around. The food, the space and the little moments in between.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-tall"><img src="assets/cafe-coffee.webp" alt="A cold coffee served at CAFE 3D"><figcaption>Something to sip</figcaption></figure>
+        <figure><img src="assets/mixed-starter-platter.webp" alt="A selection of snacks on a platter"><figcaption>Plates to share</figcaption></figure>
+        <figure><img src="assets/chicken-snack-platter.webp" alt="A saucy snack platter"><figcaption>A little treat</figcaption></figure>
+        <figure><img src="assets/rice-noodles.webp" alt="Noodles and rice served at CAFE 3D"><figcaption>Comfort food</figcaption></figure>
+        <figure><img src="assets/rice-special.webp" alt="A colourful rice platter served at CAFE 3D"><figcaption>Made for sharing</figcaption></figure>
+      </div>
+    </section>
+
+
+    <section class="locations-section section-shell" id="locations">
+      <div class="locations-heading">
+        <div>
+          <p class="eyebrow">More than one place to meet</p>
+          <h2>Find a CAFE 3D <em>near you.</em></h2>
+          <p class="locations-intro">Looking for your nearest CAFE 3D? Use your location to see nearby listings on Google Maps, or choose an outlet below.</p>
+        </div>
+        <div class="nearest-tool">
+          <span class="nearest-label">NEAR YOU</span>
+          <button class="button button-dark" id="findNearestBranch" type="button">Find the nearest CAFE 3D <span aria-hidden="true">↗</span></button>
+          <p class="location-status" id="locationStatus" role="status" aria-live="polite">Your browser will ask permission to use your location.</p>
+        </div>
+      </div>
+      <div class="branch-grid" id="branchGrid" aria-live="polite"></div>
+      <p class="branch-note">Outlet details are based on available public listings. Please call the selected outlet to confirm its current details before visiting.</p>
+    </section>
+
+    <section class="visit-section" id="visit">
+      <div class="section-shell visit-grid">
+        <div class="visit-copy">
+          <p class="eyebrow">Find your way here</p>
+          <h2>See you <em>at 3D.</em></h2>
+          <p>Come by for a snack, a meal or a celebration. We are in Khanda Colony, New Panvel West.</p>
+          <div class="contact-lines">
+            <div><span class="contact-label">ADDRESS</span><p>Shop No. 8 &amp; 9, Plot No. 88, Osho Kabir CHS, 42, Sector 10, Khanda Colony, New Panvel (West), Panvel, Maharashtra 410206.</p></div>
+            <div><span class="contact-label">CALL / WHATSAPP</span><a href="tel:+918009003799">080090 03799</a></div>
+            <div><span class="contact-label">INSTAGRAM</span><a href="https://www.instagram.com/cafe3d_khanda_colony/" target="_blank" rel="noopener">@cafe3d_khanda_colony ↗</a></div>
+          </div>
+          <div class="visit-actions">
+            <a class="button button-dark" href="https://www.google.com/maps/search/?api=1&amp;query=CAFE+3D+Shop+8+9+Osho+Kabir+CHS+Khanda+Colony+Panvel" target="_blank" rel="noopener">Get directions ↗</a>
+            <a class="text-link" href="https://wa.me/918009003799" target="_blank" rel="noopener">Message us →</a>
+          </div>
+        </div>
+        <div class="visit-card">
+          <div class="map-placeholder"><span class="map-pin">●</span><span>KHANDA COLONY</span><small>NEW PANVEL WEST</small></div>
+          <div class="visit-card-bottom"><div><strong>CAFE 3D</strong><span>Good food. Good company.</span></div><img src="assets/cafe-3d-logo.webp" alt="CAFE 3D logo"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main section-shell">
+      <a class="footer-brand" href="#home"><img src="assets/cafe-3d-logo.webp" alt=""><span>CAFE 3D<small>KHANDA COLONY · EST. 2019</small></span></a>
+      <p>Good food. Good company.<br>Your kind of place.</p>
+      <div class="footer-links"><a href="#menu">Menu</a><a href="#birthdays">Birthdays</a><a href="#locations">Locations</a><a href="#visit">Contact</a><a href="https://www.instagram.com/cafe3d_khanda_colony/" target="_blank" rel="noopener">Instagram ↗</a></div>
+    </div>
+    <div class="footer-bottom section-shell"><span>© <span id="year"></span> CAFE 3D</span><a href="#top">Back to top ↑</a><span>Khanda Colony, New Panvel</span></div>
+  </footer>
+
+  <script src="js/menu-data.js"></script>
+  <script src="js/branch-data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
